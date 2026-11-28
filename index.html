@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rithish Kumaran A — RHCSA | AWS Cloud & DevOps</title>
+  <meta name="description" content="Rithish Kumaran A — Pre-Final Year B.E. ECE Student (Class of 2028) & Aspiring Cloud, DevOps & Infrastructure Support Engineer. Linux Administration, RHCSA, AWS, Networking, IT Infrastructure Support, Docker, Podman, Jenkins, and CI/CD." />
+  <title>Rithish Kumaran A — Aspiring Cloud, DevOps &amp; Infrastructure Support Engineer</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -31,24 +32,23 @@
   </style>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 antialiased">
-  <!-- Top Navigation Bar -->
+  <!-- Sticky Top Navigation -->
   <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 backdrop-blur-md">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
       <a href="#top" class="font-bold text-base sm:text-lg tracking-tight flex items-center gap-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500">
-        <span class="font-mono text-sky-600 dark:text-sky-400">&lt;/&gt;</span>
+        <span class="font-mono text-sky-600 dark:text-sky-400">&gt;_</span>
         <span>Rithish Kumaran A</span>
       </a>
 
-      <!-- Desktop Links -->
-      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
-        <a href="#about" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors">About</a>
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#projects" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Projects</a>
         <a href="#skills" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Skills</a>
-        <a href="#certifications" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Certifications</a>
-        <a href="#work" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Experience &amp; Projects</a>
-        <a href="#education-contact" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Contact</a>
+        <a href="#credentials" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Credentials</a>
+        <a href="#contact" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors">Contact</a>
       </nav>
 
-      <!-- Right Controls: Theme Toggle + Mobile Menu Button -->
+      <!-- Theme Toggle & Mobile Menu Button -->
       <div class="flex items-center gap-2">
         <button
           id="themeToggle"
@@ -56,12 +56,10 @@
           aria-label="Toggle light and dark theme"
           class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 hover:border-sky-500/60 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
         >
-          <!-- Sun Icon (shown in dark mode) -->
-          <svg id="sunIcon" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <svg class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
           </svg>
-          <!-- Moon Icon (shown in light mode) -->
-          <svg id="moonIcon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <svg class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
           </svg>
         </button>
@@ -81,101 +79,114 @@
       </div>
     </div>
 
-    <!-- Mobile Navigation Dropdown -->
+    <!-- Mobile Dropdown -->
     <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 space-y-1 text-sm font-medium">
-      <a href="#about" class="block py-2 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-900">About</a>
-      <a href="#skills" class="block py-2 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-900">Skills</a>
-      <a href="#certifications" class="block py-2 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-900">Certifications</a>
-      <a href="#work" class="block py-2 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-900">Experience &amp; Projects</a>
-      <a href="#education-contact" class="block py-2 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-900">Contact</a>
+      <a href="#projects" class="block py-2.5 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-900">Projects</a>
+      <a href="#skills" class="block py-2.5 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-900">Skills</a>
+      <a href="#credentials" class="block py-2.5 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-900">Credentials</a>
+      <a href="#contact" class="block py-2.5 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-900">Contact</a>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero / "Let's Introduce About Myself" Section -->
-    <section id="about" class="pt-12 pb-14 sm:pt-16 sm:pb-20">
+    <!-- Hero Section -->
+    <section class="pt-12 pb-14 sm:pt-16 sm:pb-20">
       <div class="max-w-5xl mx-auto px-4 sm:px-6">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div class="lg:col-span-8 space-y-5">
-            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-mono font-medium bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/20">
-              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-              Chennai, Tamil Nadu, India • Open to Cloud &amp; DevOps Internships
+            <!-- Internship Availability Pill -->
+            <div class="inline-flex items-start sm:items-center gap-2.5 px-3.5 py-2 rounded-2xl sm:rounded-full text-xs sm:text-sm font-medium bg-emerald-500/10 text-emerald-800 dark:text-emerald-300 border border-emerald-500/25">
+              <span class="w-2 h-2 mt-1.5 sm:mt-0 shrink-0 rounded-full bg-emerald-500 animate-pulse"></span>
+              <span>Pre-Final Year Engineering Student — Open to Cloud, DevOps, Linux System Administration, IT Infrastructure Support &amp; Network Infrastructure Internships.</span>
             </div>
 
-            <p class="text-sm font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">
-              Let&apos;s Introduce About Myself
-            </p>
+            <div class="space-y-2">
+              <p class="text-sm font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">
+                Rithish Kumaran A • Pre-Final Year B.E. ECE Student (Class of 2028) • Chennai, India
+              </p>
+              <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+                Aspiring Cloud, DevOps &amp; Infrastructure Support Engineer
+              </h1>
+            </div>
 
-            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-              Rithish Kumaran A
-            </h1>
-
-            <p class="text-base sm:text-lg font-semibold text-sky-700 dark:text-sky-300 leading-snug">
-              RHCSA Certified | Linux System Administration | Networking | AWS Cloud &amp; DevOps
+            <p class="font-mono text-xs sm:text-sm font-semibold text-sky-700 dark:text-sky-300 bg-sky-500/10 border border-sky-500/20 rounded-xl px-3.5 py-2.5 inline-block leading-relaxed">
+              Linux Administration | RHCSA | AWS | Networking | IT Infrastructure Support | Docker | Podman | Jenkins | CI/CD
             </p>
 
             <p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed">
-              I am an Electronics and Communication Engineering undergraduate (Class of 2028) at
-              <strong class="font-semibold text-slate-900 dark:text-white">Sri Sairam Institute of Technology</strong>
-              and a <strong class="font-semibold text-slate-900 dark:text-white">Red Hat Certified System Administrator (RHCSA, EX200)</strong>.
-              My hands-on work centers on RHEL system administration, containerization with Podman and Docker,
-              Jenkins CI/CD pipelines, Python/Flask applications, networking fundamentals, and AWS cloud services
-              (EC2, S3, IAM, VPC), supported by <strong class="font-semibold text-slate-900 dark:text-white">6+ completed NPTEL courses</strong>.
+              Pre-Final Year Electronics and Communication Engineering student (Class of 2028) in Chennai with hands-on skills in
+              <strong class="font-semibold text-slate-900 dark:text-white">Red Hat Enterprise Linux (RHEL)</strong>,
+              <strong class="font-semibold text-slate-900 dark:text-white">IT infrastructure support</strong>,
+              containerization (<strong class="font-semibold text-slate-900 dark:text-white">Docker &amp; Podman</strong>),
+              <strong class="font-semibold text-slate-900 dark:text-white">Jenkins CI/CD pipelines</strong>,
+              network fundamentals, and <strong class="font-semibold text-slate-900 dark:text-white">AWS cloud services</strong>.
             </p>
 
-            <!-- Primary Action Buttons -->
+            <!-- Primary CTA Buttons & Profile Quick Links -->
             <div class="flex flex-wrap items-center gap-3 pt-2">
               <a
-                href="https://github.com/RITHISH-15"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-sky-500 text-white dark:text-slate-950 font-semibold text-sm hover:opacity-90 transition-opacity"
+                href="#projects"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 dark:bg-sky-500 text-white dark:text-slate-950 font-semibold text-sm hover:opacity-90 transition-opacity"
               >
-                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-                </svg>
-                GitHub
+                View Projects
+                <span aria-hidden="true">-&gt;</span>
               </a>
 
               <a
-                href="https://www.linkedin.com/in/rithish-kumaran-932b65313/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 font-semibold text-sm hover:border-sky-500 transition-colors"
+                href="#contact"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 font-semibold text-sm hover:border-sky-500 transition-colors"
               >
-                <svg class="w-4 h-4 text-sky-600 dark:text-sky-400" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
-                </svg>
-                LinkedIn
+                Get in Touch
               </a>
 
-              <a
-                href="#education-contact"
-                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 font-semibold text-sm hover:border-emerald-500 transition-colors"
-              >
-                Contact
-              </a>
+              <div class="flex items-center gap-2 pl-1">
+                <a
+                  href="https://github.com/RITHISH-15"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub Profile"
+                  class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs font-mono font-medium text-slate-700 dark:text-slate-200 hover:border-sky-500 transition-colors"
+                >
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  GitHub
+                </a>
+
+                <a
+                  href="https://www.linkedin.com/in/rithish-kumaran-932b65313/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn Profile"
+                  class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs font-mono font-medium text-slate-700 dark:text-slate-200 hover:border-sky-500 transition-colors"
+                >
+                  <svg class="w-4 h-4 text-sky-600 dark:text-sky-400" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                  LinkedIn
+                </a>
+              </div>
             </div>
           </div>
 
-          <!-- Quick Snapshot Card -->
+          <!-- Infrastructure Summary Card -->
           <aside class="lg:col-span-4 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-sm space-y-4">
             <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
-              <span class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">Profile Snapshot</span>
-              <span class="font-mono text-xs px-2 py-0.5 rounded bg-sky-500/10 text-sky-700 dark:text-sky-300">EX200</span>
+              <span class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">System Profile</span>
+              <span class="font-mono text-xs px-2.5 py-0.5 rounded-md bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 font-semibold">RHCSA EX200</span>
             </div>
             <dl class="space-y-3 text-sm">
               <div>
-                <dt class="text-slate-500 dark:text-slate-400 text-xs">Primary Focus</dt>
-                <dd class="font-semibold text-slate-900 dark:text-white">RHEL Admin, Containers, CI/CD &amp; AWS</dd>
-              </div>
-              <div>
                 <dt class="text-slate-500 dark:text-slate-400 text-xs">Academic Standing</dt>
-                <dd class="font-semibold text-slate-900 dark:text-white">B.E. ECE (Class of 2028)</dd>
+                <dd class="font-semibold text-slate-900 dark:text-white">Pre-Final Year B.E. ECE Student (Class of 2028)</dd>
               </div>
               <div>
-                <dt class="text-slate-500 dark:text-slate-400 text-xs">Continuous Learning</dt>
-                <dd class="font-semibold text-slate-900 dark:text-white">6+ NPTEL Courses Completed</dd>
+                <dt class="text-slate-500 dark:text-slate-400 text-xs">Core Focus</dt>
+                <dd class="font-semibold text-slate-900 dark:text-white">Linux Admin, Cloud, DevOps, IT Infrastructure Support &amp; Networking</dd>
+              </div>
+              <div>
+                <dt class="text-slate-500 dark:text-slate-400 text-xs">Verified Credentials</dt>
+                <dd class="font-semibold text-slate-900 dark:text-white">RHCSA, Cisco Networking &amp; 6+ NPTEL Courses</dd>
               </div>
               <div>
                 <dt class="text-slate-500 dark:text-slate-400 text-xs">Location</dt>
@@ -187,38 +198,190 @@
       </div>
     </section>
 
-    <!-- Technical Skills Section -->
-    <section id="skills" class="py-12 sm:py-16 border-t border-slate-200/80 dark:border-slate-800/80 bg-white/60 dark:bg-slate-900/40">
+    <!-- Projects Section -->
+    <section id="projects" class="py-12 sm:py-16 border-t border-slate-200/80 dark:border-slate-800/80 bg-white/60 dark:bg-slate-900/40">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 space-y-8">
         <div>
-          <p class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">Capabilities</p>
+          <p class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">Engineering Proof of Work</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">Featured Projects</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Project 1: WeatherTrust -->
+          <article class="rounded-2xl border border-amber-400/50 dark:border-amber-500/40 bg-white dark:bg-slate-900 p-6 sm:p-7 flex flex-col justify-between gap-6 shadow-sm">
+            <div class="space-y-5">
+              <!-- Title & Ongoing Badge -->
+              <div class="space-y-2">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-mono text-xs text-slate-500 dark:text-slate-400">Project 01</span>
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-semibold bg-amber-500/15 text-amber-800 dark:text-amber-300 border border-amber-500/30">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                    Ongoing
+                  </span>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white leading-snug">
+                  WeatherTrust — Chennai Weather Verification &amp; Decision Support Platform
+                </h3>
+              </div>
+
+              <!-- Tech Stack Tags -->
+              <div class="flex flex-wrap gap-1.5">
+                <span class="font-mono px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Python</span>
+                <span class="font-mono px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Linux</span>
+                <span class="font-mono px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">REST APIs</span>
+                <span class="font-mono px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Data Verification</span>
+                <span class="font-mono px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Git</span>
+              </div>
+
+              <!-- Problem Statement -->
+              <div class="rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200/80 dark:border-slate-800 p-4 space-y-1.5">
+                <h4 class="text-xs font-mono uppercase tracking-wider text-rose-600 dark:text-rose-400 font-semibold">
+                  Problem Statement
+                </h4>
+                <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                  Unverified weather alerts and fragmented forecast updates during severe Chennai weather events often create confusion and misinformation for residents and local sectors.
+                </p>
+              </div>
+
+              <!-- Our Work (3 Points) -->
+              <div class="space-y-2.5">
+                <h4 class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400 font-semibold">
+                  Our Work
+                </h4>
+                <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  <li class="flex items-start gap-2.5">
+                    <span class="font-mono text-xs font-bold text-sky-600 dark:text-sky-400 mt-0.5">01.</span>
+                    <span>Built a verification pipeline that cross-checks incoming weather reports against official IMD and RMC Chennai meteorological data.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="font-mono text-xs font-bold text-sky-600 dark:text-sky-400 mt-0.5">02.</span>
+                    <span>Implemented clear verification status tags and an admin review workflow to flag unconfirmed or conflicting alerts before public display.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="font-mono text-xs font-bold text-sky-600 dark:text-sky-400 mt-0.5">03.</span>
+                    <span>Designed sector-focused impact views to help commuters, institutions, and local planners interpret actionable weather conditions.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+              <a
+                href="https://github.com/RITHISH-15/Weather_Trust--SIH-2026"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline"
+              >
+                View Repository on GitHub
+                <span aria-hidden="true">-&gt;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Automated CI/CD Deployment Pipeline -->
+          <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-7 flex flex-col justify-between gap-6 shadow-sm">
+            <div class="space-y-5">
+              <!-- Title & Completed Badge -->
+              <div class="space-y-2">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-mono text-xs text-slate-500 dark:text-slate-400">Project 02</span>
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-semibold bg-emerald-500/15 text-emerald-800 dark:text-emerald-300 border border-emerald-500/30">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                    Completed
+                  </span>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white leading-snug">
+                  Automated CI/CD Deployment Pipeline for a Python Web Application
+                </h3>
+              </div>
+
+              <!-- Tech Stack Tags -->
+              <div class="flex flex-wrap gap-1.5">
+                <span class="font-mono px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Jenkins</span>
+                <span class="font-mono px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Git &amp; GitHub</span>
+                <span class="font-mono px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Podman / Docker</span>
+                <span class="font-mono px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Linux (RHEL)</span>
+                <span class="font-mono px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Python</span>
+              </div>
+
+              <!-- Problem Statement -->
+              <div class="rounded-xl bg-slate-50 dark:bg-slate-950/70 border border-slate-200/80 dark:border-slate-800 p-4 space-y-1.5">
+                <h4 class="text-xs font-mono uppercase tracking-wider text-rose-600 dark:text-rose-400 font-semibold">
+                  Problem Statement
+                </h4>
+                <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                  Manual code pulls, environment setup, and service restarts on Linux hosts are slow, repetitive, and prone to human configuration errors.
+                </p>
+              </div>
+
+              <!-- Our Work (3 Points) -->
+              <div class="space-y-2.5">
+                <h4 class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400 font-semibold">
+                  Our Work
+                </h4>
+                <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  <li class="flex items-start gap-2.5">
+                    <span class="font-mono text-xs font-bold text-sky-600 dark:text-sky-400 mt-0.5">01.</span>
+                    <span>Configured a Jenkins CI/CD pipeline integrated with Git and GitHub webhooks to trigger automated builds on every code push.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="font-mono text-xs font-bold text-sky-600 dark:text-sky-400 mt-0.5">02.</span>
+                    <span>Packaged the Python web application in rootless Podman/Docker containers on Red Hat Enterprise Linux for consistent runtime isolation.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="font-mono text-xs font-bold text-sky-600 dark:text-sky-400 mt-0.5">03.</span>
+                    <span>Automated testing and zero-manual-step deployment scripts to verify service health immediately after each pipeline run.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+              <a
+                href="https://github.com/RITHISH-15"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline"
+              >
+                Explore Repositories on GitHub
+                <span aria-hidden="true">-&gt;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="py-12 sm:py-16 border-t border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 space-y-8">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">Infrastructure &amp; Operations Stack</p>
           <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">Technical Skills</h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-          <!-- OS & Linux Admin -->
+          <!-- Linux & OS Administration -->
           <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-4">
-            <h3 class="font-bold text-base sm:text-lg text-slate-900 dark:text-white">OS &amp; Linux Administration</h3>
+            <h3 class="font-bold text-base sm:text-lg text-slate-900 dark:text-white">Linux &amp; OS Administration</h3>
             <div class="flex flex-wrap gap-2">
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">RHEL</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Users &amp; Groups</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Permissions</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">LVM</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">systemd</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">SELinux</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">firewalld</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Red Hat Enterprise Linux (RHEL)</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">User &amp; Group Management</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Storage &amp; LVM</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">SELinux</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">systemd</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Shell Scripting</span>
             </div>
           </div>
 
-          <!-- DevOps & Containers -->
+          <!-- CI/CD & Containers -->
           <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-4">
-            <h3 class="font-bold text-base sm:text-lg text-slate-900 dark:text-white">DevOps &amp; Containers</h3>
+            <h3 class="font-bold text-base sm:text-lg text-slate-900 dark:text-white">CI/CD &amp; Containers</h3>
             <div class="flex flex-wrap gap-2">
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-sky-500/10 text-sky-700 dark:text-sky-300">Git</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-sky-500/10 text-sky-700 dark:text-sky-300">GitHub</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-sky-500/10 text-sky-700 dark:text-sky-300">Jenkins CI/CD</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-sky-500/10 text-sky-700 dark:text-sky-300">Podman</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-sky-500/10 text-sky-700 dark:text-sky-300">Docker</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-sky-500/10 text-sky-700 dark:text-sky-300">Jenkins Pipelines</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-sky-500/10 text-sky-700 dark:text-sky-300">Podman (Rootless)</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-sky-500/10 text-sky-700 dark:text-sky-300">Docker</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-sky-500/10 text-sky-700 dark:text-sky-300">Git &amp; GitHub Workflows</span>
             </div>
           </div>
 
@@ -226,47 +389,63 @@
           <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-4">
             <h3 class="font-bold text-base sm:text-lg text-slate-900 dark:text-white">Cloud &amp; Networking</h3>
             <div class="flex flex-wrap gap-2">
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-emerald-500/10 text-emerald-700 dark:text-emerald-300">AWS EC2</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-emerald-500/10 text-emerald-700 dark:text-emerald-300">AWS S3</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-emerald-500/10 text-emerald-700 dark:text-emerald-300">AWS IAM</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-emerald-500/10 text-emerald-700 dark:text-emerald-300">AWS VPC</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">IP Addressing</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">DNS</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">SSH</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Network Architecture</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-emerald-500/10 text-emerald-700 dark:text-emerald-300">AWS (EC2, S3, IAM)</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">TCP/IP</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Subnetting</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Routing &amp; Switching Fundamentals</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">DNS/HTTP</span>
             </div>
           </div>
 
-          <!-- Programming -->
+          <!-- Programming & Automation -->
           <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-4">
-            <h3 class="font-bold text-base sm:text-lg text-slate-900 dark:text-white">Programming</h3>
+            <h3 class="font-bold text-base sm:text-lg text-slate-900 dark:text-white">Programming &amp; Automation</h3>
             <div class="flex flex-wrap gap-2">
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Python</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Flask</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Bash</span>
-              <span class="pill px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Java</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Python</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Java</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Bash Automation</span>
+              <span class="font-mono px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">REST API Integration</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Certifications Section -->
-    <section id="certifications" class="py-12 sm:py-16 border-t border-slate-200/80 dark:border-slate-800/80">
+    <!-- Credentials & Experience Section -->
+    <section id="credentials" class="py-12 sm:py-16 border-t border-slate-200/80 dark:border-slate-800/80 bg-white/60 dark:bg-slate-900/40">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 space-y-8">
         <div>
-          <p class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">Credentials</p>
-          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">Certifications &amp; Coursework</h2>
+          <p class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">Verified Training &amp; Field Practice</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">Credentials &amp; Experience</h2>
         </div>
 
+        <!-- Experience Card -->
+        <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-3 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-wider text-sky-600 dark:text-sky-400">Internship Experience</span>
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mt-0.5">
+                System Administrator Intern — Advantage Pro
+              </h3>
+            </div>
+            <span class="font-mono text-xs px-3 py-1 rounded-full bg-sky-500/10 text-sky-700 dark:text-sky-300 font-semibold w-fit">
+              15 Days
+            </span>
+          </div>
+          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+            Hands-on RHEL server administration, storage configuration, user/permission management, networking, and SELinux troubleshooting.
+          </p>
+        </article>
+
+        <!-- Certifications Grid -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
           <!-- RHCSA -->
           <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 flex flex-col justify-between gap-4">
             <div class="space-y-2">
-              <span class="font-mono text-xs text-emerald-600 dark:text-emerald-400 font-medium">Red Hat • EX200</span>
+              <span class="font-mono text-xs text-emerald-600 dark:text-emerald-400 font-semibold">Red Hat • EX200</span>
               <h3 class="font-bold text-lg text-slate-900 dark:text-white">Red Hat Certified System Administrator (RHCSA)</h3>
               <p class="text-sm text-slate-600 dark:text-slate-300">
-                Performance-based certification covering RHEL administration, storage, security, and system services.
+                Performance-based Linux administration credential covering RHEL storage, users, systemd services, networking, and SELinux security.
               </p>
             </div>
             <a
@@ -283,10 +462,10 @@
           <!-- Cisco Network Architecture -->
           <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 flex flex-col justify-between gap-4">
             <div class="space-y-2">
-              <span class="font-mono text-xs text-sky-600 dark:text-sky-400 font-medium">Cisco / Coursera</span>
+              <span class="font-mono text-xs text-sky-600 dark:text-sky-400 font-semibold">Cisco / Coursera</span>
               <h3 class="font-bold text-lg text-slate-900 dark:text-white">Network Architecture Fundamentals</h3>
               <p class="text-sm text-slate-600 dark:text-slate-300">
-                Foundations of network topologies, routing and switching concepts, addressing, and resilient network design.
+                Structured grounding in network topologies, IP addressing, routing and switching concepts, and enterprise network design.
               </p>
             </div>
             <a
@@ -300,215 +479,87 @@
             </a>
           </div>
 
-          <!-- 6+ NPTEL Courses -->
+          <!-- 6+ NPTEL Certifications -->
           <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 flex flex-col justify-between gap-4">
             <div class="space-y-2">
-              <span class="font-mono text-xs text-amber-600 dark:text-amber-400 font-medium">NPTEL</span>
-              <h3 class="font-bold text-lg text-slate-900 dark:text-white">6+ NPTEL Courses Completed</h3>
+              <span class="font-mono text-xs text-amber-600 dark:text-amber-400 font-semibold">NPTEL</span>
+              <h3 class="font-bold text-lg text-slate-900 dark:text-white">6+ NPTEL Certifications Completed</h3>
               <p class="text-sm text-slate-600 dark:text-slate-300">
-                Completed six or more NPTEL courses, including <strong class="font-semibold text-slate-900 dark:text-white">The Joy of Computing Using Python</strong>, strengthening analytical and programming fundamentals.
+                Completed six or more NPTEL certifications, including <strong class="font-semibold text-slate-900 dark:text-white">&ldquo;The Joy of Computing Using Python&rdquo;</strong>, strengthening scripting and problem-solving skills.
               </p>
             </div>
-            <span class="text-xs font-mono text-slate-500 dark:text-slate-400">Verified Academic Coursework</span>
+            <span class="font-mono text-xs text-slate-500 dark:text-slate-400">Sri Sairam Institute of Technology • Pre-Final Year B.E. ECE (Class of 2028)</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Experience & Projects Section -->
-    <section id="work" class="py-12 sm:py-16 border-t border-slate-200/80 dark:border-slate-800/80 bg-white/60 dark:bg-slate-900/40">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 space-y-10">
-        <!-- Experience -->
-        <div class="space-y-5">
-          <div>
-            <p class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">Hands-On Experience</p>
-            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">Internship</h2>
-          </div>
-
-          <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-3">
-            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
-              <h3 class="text-lg font-bold text-slate-900 dark:text-white">
-                System Administrator Intern — Advantage Pro
-              </h3>
-              <span class="font-mono text-xs px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 w-fit">
-                15-Day Internship
-              </span>
-            </div>
-            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-              Completed a 15-day internship focused on Red Hat Enterprise Linux (RHEL) system administration, covering user and group management, storage and permissions, network configuration, SELinux policies, and Linux server troubleshooting.
-            </p>
-          </article>
+    <!-- Contact Section -->
+    <section id="contact" class="py-12 sm:py-16 border-t border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 space-y-8">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">Direct Reach</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">Contact</h2>
         </div>
 
-        <!-- Projects -->
-        <div class="space-y-5">
-          <div>
-            <p class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">Proof of Work</p>
-            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">Featured Projects</h2>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <!-- WeatherTrust -->
-            <article class="rounded-2xl border border-amber-400/50 dark:border-amber-500/40 bg-white dark:bg-slate-900 p-6 flex flex-col justify-between gap-5">
-              <div class="space-y-3">
-                <div class="flex items-start justify-between gap-2">
-                  <h3 class="text-lg font-bold text-slate-900 dark:text-white">WeatherTrust</h3>
-                  <div class="flex flex-wrap items-center justify-end gap-1.5">
-                    <span class="pill px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">
-                      Ongoing
-                    </span>
-                    <span class="font-mono text-xs text-emerald-600 dark:text-emerald-400">Chennai Weather</span>
-                  </div>
-                </div>
-                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Weather verification and decision-support platform for Chennai that cross-checks incoming weather reports against official <strong class="font-semibold text-slate-900 dark:text-white">IMD</strong> and <strong class="font-semibold text-slate-900 dark:text-white">RMC Chennai</strong> sources to reduce misinformation and support timely operational decisions.
-                </p>
-                <p class="text-xs font-mono text-amber-700 dark:text-amber-300 bg-amber-500/10 rounded-lg px-3 py-2">
-                  Active Development: Expanding verification workflows, admin review views, and sector impact reporting.
-                </p>
-                <div class="flex flex-wrap gap-1.5 pt-1">
-                  <span class="pill px-2.5 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Python</span>
-                  <span class="pill px-2.5 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Flask</span>
-                  <span class="pill px-2.5 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">IMD &amp; RMC Verification</span>
-                </div>
-              </div>
-              <div>
-                <a
-                  href="https://github.com/RITHISH-15/Weather_Trust--SIH-2026"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center gap-1.5 text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline"
-                >
-                  View Repository on GitHub
-                  <span aria-hidden="true">-&gt;</span>
-                </a>
-              </div>
-            </article>
-
-            <!-- Automated CI/CD Pipeline for a Python Flask Application -->
-            <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 flex flex-col justify-between gap-5">
-              <div class="space-y-3">
-                <div class="flex items-center justify-between gap-2">
-                  <h3 class="text-lg font-bold text-slate-900 dark:text-white">Automated CI/CD Pipeline for a Python Flask Application</h3>
-                  <span class="font-mono text-xs text-sky-600 dark:text-sky-400">DevOps</span>
-                </div>
-                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Built a Python Flask web application paired with an automated CI/CD workflow integrating <strong class="font-semibold text-slate-900 dark:text-white">Git</strong>, <strong class="font-semibold text-slate-900 dark:text-white">GitHub</strong>, and <strong class="font-semibold text-slate-900 dark:text-white">Jenkins</strong> to streamline code integration, testing, and deployment stages.
-                </p>
-                <div class="flex flex-wrap gap-1.5 pt-1">
-                  <span class="pill px-2.5 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Git</span>
-                  <span class="pill px-2.5 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">GitHub</span>
-                  <span class="pill px-2.5 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Jenkins</span>
-                  <span class="pill px-2.5 py-0.5 rounded text-xs bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Python / Flask</span>
-                </div>
-              </div>
-              <div>
-                <a
-                  href="https://github.com/RITHISH-15"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center gap-1.5 text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline"
-                >
-                  Explore on GitHub
-                  <span aria-hidden="true">-&gt;</span>
-                </a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education & Contact Section -->
-    <section id="education-contact" class="py-12 sm:py-16 border-t border-slate-200/80 dark:border-slate-800/80">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8">
-        <!-- Education -->
-        <div class="lg:col-span-6 space-y-5">
-          <div>
-            <p class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">Academics</p>
-            <h2 class="text-2xl font-bold tracking-tight mt-1">Education</h2>
-          </div>
-
-          <div class="space-y-4">
-            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
-              <div class="flex items-center justify-between gap-2">
-                <h3 class="font-bold text-slate-900 dark:text-white">B.E. Electronics and Communication Engineering</h3>
-                <span class="font-mono text-xs text-sky-600 dark:text-sky-400">2028</span>
-              </div>
-              <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">
-                Sri Sairam Institute of Technology, Chennai
-              </p>
-            </div>
-
-            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5">
-              <div class="flex items-center justify-between gap-2">
-                <h3 class="font-bold text-slate-900 dark:text-white">Higher Secondary</h3>
-                <span class="font-mono text-xs text-slate-500 dark:text-slate-400">2024</span>
-              </div>
-              <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">
-                Sita Devi Garodia Hindu Vidyalaya, Chennai
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Contact -->
-        <div class="lg:col-span-6 space-y-5">
-          <div>
-            <p class="text-xs font-mono uppercase tracking-wider text-sky-600 dark:text-sky-400">Get in Touch</p>
-            <h2 class="text-2xl font-bold tracking-tight mt-1">Contact Details</h2>
-          </div>
-
-          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 space-y-4">
-            <div class="space-y-1">
-              <span class="text-xs text-slate-500 dark:text-slate-400 block">Email</span>
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <a
-                  id="emailText"
-                  href="mailto:rithishkumaran4933@gmail.com"
-                  class="font-mono text-sm font-medium text-slate-900 dark:text-white hover:text-sky-600 dark:hover:text-sky-400 break-all"
-                >
-                  rithishkumaran4933@gmail.com
-                </a>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-sm">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Email with One-Click Copy -->
+            <div class="space-y-2">
+              <span class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 block">Email</span>
+              <a
+                href="mailto:rithishkumaran4933@gmail.com"
+                class="font-mono text-sm font-semibold text-slate-900 dark:text-white hover:text-sky-600 dark:hover:text-sky-400 break-all block"
+              >
+                rithishkumaran4933@gmail.com
+              </a>
+              <div class="pt-1 flex items-center gap-2">
                 <button
                   id="copyEmailBtn"
                   type="button"
-                  class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-500/10 text-sky-700 dark:text-sky-300 hover:bg-sky-500/20 transition-colors cursor-pointer"
+                  class="px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-sky-500/10 text-sky-700 dark:text-sky-300 border border-sky-500/20 hover:bg-sky-500/20 transition-colors cursor-pointer"
                 >
                   Copy Email
                 </button>
               </div>
-              <p id="copyFeedback" class="text-xs font-mono text-emerald-600 dark:text-emerald-400 h-4"></p>
+              <p id="copyFeedback" role="status" aria-live="polite" class="text-xs font-mono text-emerald-600 dark:text-emerald-400 min-h-[1rem]"></p>
             </div>
 
-            <div class="space-y-1 pt-2 border-t border-slate-100 dark:border-slate-800">
-              <span class="text-xs text-slate-500 dark:text-slate-400 block">Phone</span>
+            <!-- Phone -->
+            <div class="space-y-2">
+              <span class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 block">Phone</span>
               <a
                 href="tel:+919445313353"
-                class="font-mono text-sm font-medium text-slate-900 dark:text-white hover:text-sky-600 dark:hover:text-sky-400"
+                class="font-mono text-sm font-semibold text-slate-900 dark:text-white hover:text-sky-600 dark:hover:text-sky-400 block"
               >
                 +91 94453 13353
               </a>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Available for internship interviews &amp; technical discussions</p>
             </div>
 
-            <div class="flex flex-wrap gap-3 pt-2">
-              <a
-                href="https://github.com/RITHISH-15"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline"
-              >
-                GitHub
-              </a>
-              <span class="text-slate-300 dark:text-slate-700">|</span>
-              <a
-                href="https://www.linkedin.com/in/rithish-kumaran-932b65313/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline"
-              >
-                LinkedIn
-              </a>
+            <!-- Location & Profiles -->
+            <div class="space-y-2">
+              <span class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 block">Location &amp; Profiles</span>
+              <p class="text-sm font-semibold text-slate-900 dark:text-white">Chennai, Tamil Nadu, India</p>
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <a
+                  href="https://github.com/RITHISH-15"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline"
+                >
+                  GitHub
+                </a>
+                <span class="text-slate-300 dark:text-slate-700">|</span>
+                <a
+                  href="https://www.linkedin.com/in/rithish-kumaran-932b65313/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline"
+                >
+                  LinkedIn
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -517,10 +568,10 @@
   </main>
 
   <!-- Footer -->
-  <footer class="border-t border-slate-200 dark:border-slate-800 py-6 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-6 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2">
-      <span>Rithish Kumaran A • Chennai, India</span>
-      <span class="font-mono text-xs">RHCSA • RHEL • AWS • DevOps</span>
+      <span>Rithish Kumaran A • Pre-Final Year B.E. ECE (2028) • Chennai, India</span>
+      <span class="font-mono text-xs">Linux Administration • RHCSA • AWS • IT Infrastructure Support • DevOps • CI/CD</span>
     </div>
   </footer>
 
@@ -534,14 +585,14 @@
       const copyFeedback = document.getElementById('copyFeedback');
       const emailAddress = 'rithishkumaran4933@gmail.com';
 
-      // Initialize theme from saved preference or system preference
+      // Restore theme preference or follow system setting
       try {
         const savedTheme = localStorage.getItem('portfolio-theme');
         if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
           root.classList.add('dark');
         }
       } catch (err) {
-        // Ignore storage restrictions in sandboxed environments
+        // Ignore storage errors in restricted contexts
       }
 
       themeToggle.addEventListener('click', function () {
@@ -549,18 +600,17 @@
         try {
           localStorage.setItem('portfolio-theme', isDark ? 'dark' : 'light');
         } catch (err) {
-          // Ignore storage restrictions
+          // Ignore storage errors
         }
       });
 
-      // Mobile menu toggle
+      // Mobile navigation toggle
       menuToggle.addEventListener('click', function () {
         const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
         menuToggle.setAttribute('aria-expanded', String(!expanded));
         mobileMenu.classList.toggle('hidden');
       });
 
-      // Close mobile menu when a link is clicked
       mobileMenu.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', function () {
           menuToggle.setAttribute('aria-expanded', 'false');
@@ -568,7 +618,7 @@
         });
       });
 
-      // One-click email copy with fallback
+      // One-click email copy using execCommand with Clipboard API fallback
       copyEmailBtn.addEventListener('click', function () {
         let copied = false;
         try {
